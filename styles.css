@@ -1142,6 +1142,10 @@ body.nav-open .nav-toggle span:nth-child(3) {
 	object-position: 82% 20%;
 }
 
+.member-card img.member-focus-robert {
+	object-position: 38% 15%;
+}
+
 .member-card:hover img {
 	filter: grayscale(0) contrast(1.08);
 	transform: scale(1.04);
