@@ -283,9 +283,9 @@ body.nav-open .nav-toggle span:nth-child(3) {
 	position: absolute;
 	inset: 0;
 	background:
-		linear-gradient(to bottom, rgba(3, 3, 3, 0.3), var(--black)),
-		url('images/hero-band.jpg') center / cover no-repeat;
-	opacity: 0.28;
+		linear-gradient(to bottom, rgba(3, 3, 3, 0.35), var(--black)),
+		url('assets/images/walrus_2026_full_stage.jpg') center / cover no-repeat;
+	opacity: 0.22;
 	z-index: -1;
 }
 
@@ -1109,9 +1109,9 @@ body.nav-open .nav-toggle span:nth-child(3) {
 
 .rumors-image img {
 	width: 100%;
-	aspect-ratio: 4 / 5;
+	aspect-ratio: 3 / 2;
 	object-fit: cover;
-	filter: grayscale(0.55) contrast(1.08);
+	filter: grayscale(0.2) contrast(1.08);
 	box-shadow: var(--shadow);
 }
 
@@ -1131,14 +1131,19 @@ body.nav-open .nav-toggle span:nth-child(3) {
 	width: 100%;
 	aspect-ratio: 4 / 5;
 	object-fit: cover;
-	filter: grayscale(0.7) contrast(1.1);
+	object-position: center 20%;
+	filter: grayscale(0.2) contrast(1.06);
 	transition:
 		filter 0.3s ease,
 		transform 0.3s ease;
 }
 
+.member-card img.member-focus-right {
+	object-position: 82% 20%;
+}
+
 .member-card:hover img {
-	filter: grayscale(0.15) contrast(1.08);
+	filter: grayscale(0) contrast(1.08);
 	transform: scale(1.04);
 }
 
@@ -1173,45 +1178,52 @@ body.nav-open .nav-toggle span:nth-child(3) {
 .gallery-grid {
 	display: grid;
 	grid-template-columns: repeat(6, 1fr);
+	grid-auto-flow: dense;
 	gap: 14px;
 }
 
 .gallery-item {
 	position: relative;
 	overflow: hidden;
-	min-height: 220px;
+	padding: 0;
 	border: 1px solid var(--border);
-	background: transparent;
+	background: rgba(5, 5, 5, 0.85);
 	cursor: pointer;
 }
 
-.gallery-item:nth-child(1),
-.gallery-item:nth-child(6) {
+.gallery-item--landscape {
 	grid-column: span 2;
-	grid-row: span 2;
+	grid-row: span 1;
+	aspect-ratio: 3 / 2;
 }
 
-.gallery-item:nth-child(2),
-.gallery-item:nth-child(3),
-.gallery-item:nth-child(4),
-.gallery-item:nth-child(5) {
+.gallery-item--portrait {
 	grid-column: span 2;
+	grid-row: span 2;
+	height: 100%;
+}
+
+.gallery-item--wide {
+	grid-column: span 3;
+	grid-row: span 1;
+	aspect-ratio: 3 / 2;
 }
 
 .gallery-item img {
+	display: block;
 	width: 100%;
 	height: 100%;
-	min-height: 220px;
 	object-fit: cover;
-	filter: grayscale(0.75) contrast(1.15);
+	object-position: center 20%;
+	filter: grayscale(0.15) contrast(1.06);
 	transition:
 		transform 0.35s ease,
 		filter 0.35s ease;
 }
 
 .gallery-item:hover img {
-	transform: scale(1.08);
-	filter: grayscale(0.2) contrast(1.1);
+	transform: scale(1.06);
+	filter: grayscale(0) contrast(1.08);
 }
 
 /* Merch */
@@ -1369,15 +1381,17 @@ body.nav-open .nav-toggle span:nth-child(3) {
 		grid-template-columns: repeat(2, 1fr);
 	}
 
-	.gallery-item,
-	.gallery-item:nth-child(1),
-	.gallery-item:nth-child(2),
-	.gallery-item:nth-child(3),
-	.gallery-item:nth-child(4),
-	.gallery-item:nth-child(5),
-	.gallery-item:nth-child(6) {
+	.gallery-item--landscape,
+	.gallery-item--wide {
 		grid-column: span 1;
 		grid-row: span 1;
+		aspect-ratio: 3 / 2;
+	}
+
+	.gallery-item--portrait {
+		grid-column: span 1;
+		grid-row: span 2;
+		height: 100%;
 	}
 }
 
@@ -1409,6 +1423,20 @@ body.nav-open .nav-toggle span:nth-child(3) {
 	.member-grid,
 	.gallery-grid {
 		grid-template-columns: 1fr;
+	}
+
+	.gallery-item--portrait {
+		grid-column: span 1;
+		grid-row: span 1;
+		height: auto;
+		aspect-ratio: 3 / 4;
+	}
+
+	.gallery-item--landscape,
+	.gallery-item--wide {
+		grid-column: span 1;
+		grid-row: span 1;
+		aspect-ratio: 3 / 2;
 	}
 
 	.site-footer {
