@@ -392,89 +392,266 @@
             <div class="section-heading reveal">
               <p class="eyebrow">Gallery</p>
               <h2>Photos</h2>
-              <p>Live at The Flying Walrus — McAllen, TX (12.04.26).</p>
+              <p id="gallerySubtitle">Live at The Flying Walrus — McAllen, TX (12.04.26).</p>
             </div>
 
-            <div class="gallery-grid">
-              <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_robert_blue_light.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_blue_light.jpg" alt="Robert Ruelas singing under blue stage lights at The Flying Walrus" loading="lazy" />
+            <div class="gallery-tabs reveal" role="tablist" aria-label="Photo gallery collections">
+              <button
+                type="button"
+                class="gallery-tab is-active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="gallery-walrus"
+                data-gallery-tab="walrus"
+                data-gallery-subtitle="Live at The Flying Walrus — McAllen, TX (12.04.26)."
+              >
+                <i class="fa-solid fa-bolt"></i> Flying Walrus (12.04.26)
               </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_full_stage.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_full_stage.jpg" alt="And Venus full stage view at The Flying Walrus" loading="lazy" />
+              <button
+                type="button"
+                class="gallery-tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="gallery-archive"
+                data-gallery-tab="archive"
+                data-gallery-subtitle="Studio sessions, rehearsals, and earlier live shows."
+              >
+                <i class="fa-solid fa-box-archive"></i> Band &amp; Studio Archive
               </button>
+            </div>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_adolfo_blue_fog.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_adolfo_blue_fog.jpg" alt="Adolfo Pérez playing bass in blue fog at The Flying Walrus" loading="lazy" />
-              </button>
+            <div class="gallery-panel is-active" id="gallery-walrus" role="tabpanel" data-gallery-panel="walrus">
+              <div class="gallery-grid">
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_robert_blue_light.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_blue_light.jpg" alt="Robert Ruelas singing under blue stage lights at The Flying Walrus" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_nate_pedalboard.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_nate_pedalboard.jpg" alt="Nathaniel Garcia adjusting pedalboard with Fernando Cruz on drums" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_full_stage.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_full_stage.jpg" alt="And Venus full stage view at The Flying Walrus" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_nate_live.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_nate_live.jpg" alt="Robert Ruelas and Nathaniel Garcia performing live" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_adolfo_blue_fog.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_adolfo_blue_fog.jpg" alt="Adolfo Pérez playing bass in blue fog at The Flying Walrus" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_nate_vocals_portrait.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_nate_vocals_portrait.jpg" alt="Nathaniel Garcia playing guitar and singing live" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_nate_pedalboard.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_nate_pedalboard.jpg" alt="Nathaniel Garcia adjusting pedalboard with Fernando Cruz on drums" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_fernando_drums.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_fernando_drums.jpg" alt="Fernando Cruz playing drums at The Flying Walrus" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_nate_live.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_nate_live.jpg" alt="Robert Ruelas and Nathaniel Garcia performing live" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_adolfo_purple_beam.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_adolfo_purple_beam.jpg" alt="Adolfo Pérez playing bass under spotlight beam" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_nate_vocals_portrait.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_nate_vocals_portrait.jpg" alt="Nathaniel Garcia playing guitar and singing live" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_bw.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_bw.jpg" alt="Robert Ruelas singing and playing guitar in black and white" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_fernando_drums.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_fernando_drums.jpg" alt="Fernando Cruz playing drums at The Flying Walrus" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_nate_red.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_nate_red.jpg" alt="Robert Ruelas and Nathaniel Garcia in red stage lights" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_adolfo_purple_beam.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_adolfo_purple_beam.jpg" alt="Adolfo Pérez playing bass under spotlight beam" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_robert_lespaul_tap.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_lespaul_tap.jpg" alt="Robert Ruelas playing Les Paul upright on stage" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_bw.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_bw.jpg" alt="Robert Ruelas singing and playing guitar in black and white" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_nate_guitar.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_nate_guitar.jpg" alt="Nathaniel Garcia playing Fender offset guitar on stage" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_nate_red.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_nate_red.jpg" alt="Robert Ruelas and Nathaniel Garcia in red stage lights" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_adolfo_stage.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_adolfo_stage.jpg" alt="Adolfo Pérez playing white Precision bass on stage" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_robert_lespaul_tap.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_lespaul_tap.jpg" alt="Robert Ruelas playing Les Paul upright on stage" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_adolfo_ampeg_blue.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_adolfo_ampeg_blue.jpg" alt="Adolfo Pérez playing bass in front of Ampeg stack under blue light" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_nate_guitar.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_nate_guitar.jpg" alt="Nathaniel Garcia playing Fender offset guitar on stage" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_mic_red.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_mic_red.jpg" alt="Robert Ruelas singing and playing Les Paul under red stage lights" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_adolfo_stage.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_adolfo_stage.jpg" alt="Adolfo Pérez playing white Precision bass on stage" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_nate_hair_whip.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_nate_hair_whip.jpg" alt="Nathaniel Garcia mid-performance with hair flying at The Flying Walrus" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_adolfo_ampeg_blue.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_adolfo_ampeg_blue.jpg" alt="Adolfo Pérez playing bass in front of Ampeg stack under blue light" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_fernando_drums_action.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_fernando_drums_action.jpg" alt="Fernando Cruz mid-strike on drums at The Flying Walrus" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_robert_mic_red.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_mic_red.jpg" alt="Robert Ruelas singing and playing Les Paul under red stage lights" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_nate_green_beams.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_nate_green_beams.jpg" alt="Nathaniel Garcia playing guitar through green and blue light trails" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/walrus_2026_nate_hair_whip.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_nate_hair_whip.jpg" alt="Nathaniel Garcia mid-performance with hair flying at The Flying Walrus" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape gallery-item--wide reveal" data-image="assets/images/walrus_2026_robert_closeup.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_robert_closeup.jpg" alt="Robert Ruelas vocals closeup at The Flying Walrus" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_fernando_drums_action.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_fernando_drums_action.jpg" alt="Fernando Cruz mid-strike on drums at The Flying Walrus" loading="lazy" />
+                </button>
 
-              <button class="gallery-item gallery-item--landscape gallery-item--wide reveal" data-image="assets/images/walrus_2026_adolfo_red_light.jpg" aria-label="Enlarge photo">
-                <img src="assets/images/walrus_2026_adolfo_red_light.jpg" alt="Adolfo Pérez playing bass backlit in crimson glow" loading="lazy" />
-              </button>
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/walrus_2026_nate_green_beams.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_nate_green_beams.jpg" alt="Nathaniel Garcia playing guitar through green and blue light trails" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape gallery-item--wide reveal" data-image="assets/images/walrus_2026_robert_closeup.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_robert_closeup.jpg" alt="Robert Ruelas vocals closeup at The Flying Walrus" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape gallery-item--wide reveal" data-image="assets/images/walrus_2026_adolfo_red_light.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/walrus_2026_adolfo_red_light.jpg" alt="Adolfo Pérez playing bass backlit in crimson glow" loading="lazy" />
+                </button>
+              </div>
+            </div>
+
+            <div class="gallery-panel" id="gallery-archive" role="tabpanel" data-gallery-panel="archive" hidden>
+              <div class="gallery-grid">
+                <!-- Block 1: [P, L, P, L] -->
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/and_venus_walrus.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/and_venus_walrus.jpg" alt="And Venus performing live at The Flying Walrus (archive)" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/and_venus_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/and_venus_studio.jpg" alt="And Venus recording in the studio" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/and_venus_rehearsal.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/and_venus_rehearsal.jpg" alt="And Venus rehearsal session" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/956_ABV_Group_Photo.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/956_ABV_Group_Photo.jpg" class="gallery-pos-center" alt="And Venus group portrait at 956 ABV Podcast" loading="lazy" />
+                </button>
+
+                <!-- Block 2: [L, P, P, L] -->
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/real_tape_recording.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/real_tape_recording.jpg" alt="Analog 24-track tape recording machine" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/console_SOR_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/console_SOR_studio.jpg" alt="Mixing console during studio session" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/dofo_SOR_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/dofo_SOR_studio.jpg" alt="Adolfo Pérez tracking bass in the studio" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/956_ABV_And_Venus_Group2.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/956_ABV_And_Venus_Group2.jpg" class="gallery-pos-center" alt="And Venus on the 956 ABV Podcast" loading="lazy" />
+                </button>
+
+                <!-- Block 3: [P, L, P, L] -->
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/fer_SOR_studio2.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/fer_SOR_studio2.jpg" alt="Fernando Cruz in the studio" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/bob_SOR_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_SOR_studio.jpg" alt="Robert Ruelas during studio tracking" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/bobs_guitar_practice.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bobs_guitar_practice.jpg" alt="Robert Ruelas guitar practice" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/nate_SOR_drums.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/nate_SOR_drums.jpg" alt="Nathaniel Garcia in the drum room during studio session" loading="lazy" />
+                </button>
+
+                <!-- Block 4: [L, P, P, L] -->
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/bob_guitar_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_guitar_studio.jpg" alt="Robert Ruelas playing electric guitar in the studio" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/bob_aces.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_aces.jpg" alt="Robert Ruelas live at Aces" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/dofo_aces.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/dofo_aces.jpg" alt="Adolfo Pérez live on bass at Aces" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/nate_aces.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/nate_aces.jpg" alt="Nathaniel Garcia playing guitar live at Aces" loading="lazy" />
+                </button>
+
+                <!-- Block 5: [P, L, P, L] -->
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/fer_aces.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/fer_aces.jpg" alt="Fernando Cruz on drums live at Aces" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/nate_aces_solo.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/nate_aces_solo.jpg" alt="Nathaniel Garcia playing solo guitar at Aces" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/bob_walrus2.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_walrus2.jpg" alt="Robert Ruelas live at The Flying Walrus (archive)" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/bob_walrus.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_walrus.jpg" alt="Robert Ruelas singing live at The Flying Walrus (archive)" loading="lazy" />
+                </button>
+
+                <!-- Block 6: [L, P, P, L] -->
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/nate_walrus.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/nate_walrus.jpg" alt="Nathaniel Garcia live at The Flying Walrus (archive)" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/bob_papajoes.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_papajoes.jpg" alt="Robert Ruelas live at Papa Joe's" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/dofo_papa.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/dofo_papa.jpg" alt="Adolfo Pérez live at Papa Joe's" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/bob_SOR_studio2.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_SOR_studio2.jpg" alt="Robert Ruelas studio tracking portrait" loading="lazy" />
+                </button>
+
+                <!-- Block 7: [P, L, P, L] -->
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/fer_papa.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/fer_papa.jpg" alt="Fernando Cruz on drums at Papa Joe's" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/fer_SOR_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/fer_SOR_studio.jpg" alt="Fernando Cruz drum tracking at Sound of Reason Studio" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/nate_papa.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/nate_papa.jpg" alt="Nathaniel Garcia live at Papa Joe's" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/nate_SOR_studio.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/nate_SOR_studio.jpg" alt="Nathaniel Garcia recording in the studio" loading="lazy" />
+                </button>
+
+                <!-- Block 8: [L, P, P, L] -->
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/dofo_bass_closeup.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/dofo_bass_closeup.jpg" alt="Adolfo Pérez bass guitar closeup" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/bob_maracas.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_maracas.jpg" alt="Robert Ruelas performing vocals and percussion" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--portrait reveal" data-image="assets/images/bob_scream_maracas.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_scream_maracas.jpg" alt="Robert Ruelas performing live with maracas" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape reveal" data-image="assets/images/bob_acoustic.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_acoustic.jpg" alt="Robert Ruelas acoustic guitar session" loading="lazy" />
+                </button>
+
+                <!-- Finale Row: [2 Wide L] -->
+                <button class="gallery-item gallery-item--landscape gallery-item--wide reveal" data-image="assets/images/bob_fer_dofo_rose.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/bob_fer_dofo_rose.jpg" alt="Robert, Fernando, and Adolfo band photo" loading="lazy" />
+                </button>
+
+                <button class="gallery-item gallery-item--landscape gallery-item--wide reveal" data-image="assets/images/av_jitters.jpg" aria-label="Enlarge photo">
+                  <img src="assets/images/av_jitters.jpg" alt="And Venus early rehearsal room performance" loading="lazy" />
+                </button>
+              </div>
             </div>
           </div>
         </section>

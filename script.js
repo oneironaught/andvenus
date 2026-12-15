@@ -114,3 +114,38 @@ document.addEventListener('keydown', (event) => {
 		closeNewsLightbox();
 	}
 });
+
+// Gallery tabs (Flying Walrus vs Studio & Live Archive)
+const galleryTabs = document.querySelectorAll('[data-gallery-tab]');
+const galleryPanels = document.querySelectorAll('[data-gallery-panel]');
+const gallerySubtitle = document.getElementById('gallerySubtitle');
+
+galleryTabs.forEach((tab) => {
+	tab.addEventListener('click', () => {
+		const target = tab.getAttribute('data-gallery-tab');
+		const subtitle = tab.getAttribute('data-gallery-subtitle');
+
+		galleryTabs.forEach((item) => {
+			const isSelected = item === tab;
+			item.classList.toggle('is-active', isSelected);
+			item.setAttribute('aria-selected', String(isSelected));
+		});
+
+		if (gallerySubtitle && subtitle) {
+			gallerySubtitle.textContent = subtitle;
+		}
+
+		galleryPanels.forEach((panel) => {
+			const isMatch = panel.getAttribute('data-gallery-panel') === target;
+			panel.hidden = !isMatch;
+			panel.classList.toggle('is-active', isMatch);
+
+			if (isMatch) {
+				panel.querySelectorAll('.reveal').forEach((el) => {
+					el.classList.add('visible');
+					revealObserver.unobserve(el);
+				});
+			}
+		});
+	});
+});
